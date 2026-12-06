@@ -507,7 +507,7 @@
         <div class="ci-icon">✉️</div>
         <div>
           <h4>E-mail</h4>
-          <a href="mailto:buh.otchet@melgu.ru">info@example.ru</a>
+          <a href="mailto:buh.otchet@melgu.ru">buh.otchet@melgu.ru</a>
         </div>
       </div>
       <div class="contact-item">
