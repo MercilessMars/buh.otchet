@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
@@ -500,21 +500,21 @@
         <div class="ci-icon">📞</div>
         <div>
           <h4>Телефон</h4>
-          <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+          <a href="tel:+79900004453">+7 (000) 000-44-53</a>
         </div>
       </div>
       <div class="contact-item">
         <div class="ci-icon">✉️</div>
         <div>
           <h4>E-mail</h4>
-          <a href="mailto:info@example.ru">info@example.ru</a>
+          <a href="mailto:buh.otchet@melgu.ru">info@example.ru</a>
         </div>
       </div>
       <div class="contact-item">
         <div class="ci-icon">📍</div>
         <div>
           <h4>Адрес</h4>
-          <p>г. Москва, ул. Примерная, д. 1, офис 10</p>
+          <p>г. Мелитополь, просп. Богдана Хмельницького, д. 18</p>
         </div>
       </div>
       <div class="contact-item">
