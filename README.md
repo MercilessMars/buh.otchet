@@ -473,7 +473,7 @@
         </div>
         <div>
           <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" required placeholder="you@example.com">
+          <input type="email" id="email" name="email" required placeholder="ваш@адрес.com">
         </div>
         <div>
           <label for="topic">Тема обращения</label>
@@ -562,4 +562,4 @@
     </div>
   </div>
   <div class="footer-bottom">
-    © <span id="year"></span> БухПрофи. Все
+    © <span id="year"></span> БухПрофи
