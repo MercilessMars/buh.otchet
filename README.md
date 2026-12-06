@@ -557,8 +557,8 @@
       <h4>Контакты</h4>
       <ul>
         <li><a href="tel:+70000000000">+7 (990) 000-44-53</a></li>
-        <li><a href="mailto:info@example.ru">info@example.ru</a></li>
-        <li>г. Москва, ул. Примерная, 1</li>
+        <li><a href="buh.otchet@melgu.ru">buh.otchet@melgu.ru</a></li>
+        <li>г. Мелитополь, просп. Богдана Хмельницького, д. 18</li>
       </ul>
     </div>
   </div>
